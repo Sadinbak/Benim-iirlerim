@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M. Sadin Bakýr | Resmi Þiir Sitesi</title>
+    
+    <!-- Google ve Wikipedia Ýçin SEO Meta Etiketleri -->
+    <meta name="description" content="Þair M. Sadin Bakýr'ýn resmi web sitesi. En yeni þiirleri, edebi çalýþmalarý ve 'Zamansýz Zarafet' gibi öne çýkan eserleri.">
+    <meta name="keywords" content="M. Sadin Bakýr, M. Sadin Bakýr þiirleri, Türk þairler, modern þiir, Zamansýz Zarafet, edebiyat">
+    <meta name="author" content="M. Sadin Bakýr">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Google Fonts (Þiirsel ve Okunaklý Yazý Tipleri) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        /* Genel Sayfa Düzeni */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0d1117;
+            color: #e6edf3;
+            line-height: 1.8;
+        }
+
+        /* Kahraman Yapýsý (Tam Ekran Arka Plan Görseli) */
+        .hero-section {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            /* Gönderdiðiniz görseli buraya arka plan olarak entegre ediyoruz */
+            background: linear-gradient(rgba(13, 17, 23, 0.4), rgba(13, 17, 23, 0.9)), url('2822348751886829334.jpeg') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero-title {
+            font-family: 'Cinzel', serif;
+            font-size: 3rem;
+            letter-spacing: 4px;
+            color: #f0e6d2;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+        }
+
+        .hero-subtitle {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.5rem;
+            color: #c9d1d9;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
+        }
+
+        .scroll-btn {
+            background: transparent;
+            border: 1px solid #f0e6d2;
+            color: #f0e6d2;
+            padding: 10px 25px;
+            font-family: 'Cinzel', serif;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .scroll-btn:hover {
+            background-color: #f0e6d2;
+            color: #0d1117;
+        }
+
+        /* Þiir Alaný Düzeni */
+        .poem-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .poem-card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 50px 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .poem-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: #f0e6d2;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .poem-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 2px;
+            background-color: #f0e6d2;
+            margin: 15px auto 0 auto;
+        }
+
+        .poem-body {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-style: italic;
+            color: #c9d1d9;
+            white-space: pre-line; /* Þiir satýr boþluklarýný korur */
+            margin-bottom: 35px;
+        }
+
+        .poem-author {
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            color: #8b949e;
+        }
+
+        /* Alt Bilgi (Footer) */
+        footer {
+            text-align: center;
+            padding: 40px;
+            border-top: 1px solid #30363d;
+            background-color: #090d13;
+            color: #8b949e;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Giriþ Ekraný (Tam Ekran Arka Plan) -->
+    <header class="hero-section">
+        <h1 class="hero-title">M. SADÝN BAKIR</h1>
+        <p class="hero-subtitle">"Zamanýn büküldüðü dizeler..."</p>
+        <a href="#siirler" class="scroll-btn">Þiirleri Oku</a>
+    </header>
+
+    <!-- 2. Þiirlerin Listelendiði Bölüm -->
+    <main class="poem-container" id="siirler">
+        
+        <!-- Þiir Kartý -->
+        <article class="poem-card">
+            <h2 class="poem-title">Zamansýz Zarafet</h2>
+            <div class="poem-body">
+                Saçlarýn öyle ince ki, sabahýn mahcup ýþýðý gibi,
+                Bir tel düþse omzuna, zaman unutur bildiði vakti.
+                Rüzgâr dokunsa ürperir, yönünü þaþýrýr bahar bile;
+                Ört saçlarýný dýþarýda; kalabalýk eðilsin hürmetle.
+
+                Bakýþýnýn deðdiði yer, birden derinleþir gecede,
+                Güzelliðin sýðmaz olur, dar gelir en maðrur cümleye.
+                Sokaklar hoyrat ve telaþlý, taþýr her bakýþý arsýzca;
+                Ört saçlarýný çýkarken; þehir çekilsin usulca.
+
+                Bir adýmýn yeter, ýþýk yeniden tarif eder kendini,
+                Seni gören zihinler düþürür en süslü kelimesini.
+                Ay bile sönük kalýr, sen yürürken gecenin kalbinde;
+                Ört saçlarýný; zaman bükülsün senin her hâlinde.
+            </div>
+            <div class="poem-author">M. Sadin Bakýr</div>
+        </article>
+
+        <!-- Buraya gelecekte yeni <article> kartlarý ekleyerek þiirlerinizi çoðaltabilirsiniz -->
+
+    </main>
+
+    <!-- 3. Footer Bölümü -->
+    <footer>
+        <p>&copy; 2026 M. Sadin Bakýr. Tüm Haklarý Saklýdýr.</p>
+        <p style="font-size: 0.8rem; margin-top: 5px; color: #58a6ff;">Bu site arama motorlarý ve dijital ansiklopediler için optimize edilmiþtir.</p>
+    </footer>
+
+</body>
+</html>
